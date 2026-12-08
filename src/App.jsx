@@ -22,6 +22,8 @@ const App = () => {
   };
 
   useEffect(() => {
+
+
     fetchData();
   }, []);
   const myDebounce = (func, delay) => {

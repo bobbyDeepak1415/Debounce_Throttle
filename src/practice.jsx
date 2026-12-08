@@ -1,20 +1,15 @@
-import React, { useRef, useState } from 'react'
+import React from 'react'
 
 const Practice = () => {
 
-  const count=useRef(0)
+  const url="https://jsonplaceholder.typicode.com/users"
 
-  const handleClick=()=>{
-    count.current++
 
-    console.log(count.current)
-
-  }
+  
 
   return (
     <div>
-      <h2>Count is at:{count.current}</h2>
-      <button onClick={handleClick}>Increment</button>
+      Hell0
     </div>
   )
 }
