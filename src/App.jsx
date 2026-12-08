@@ -55,6 +55,8 @@ const App = () => {
     name.toLowerCase().startsWith(input.toLowerCase()),
   );
 
+
+  
   const handleClick = () => {
     alert(input);
     setInput("");
