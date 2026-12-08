@@ -32,7 +32,7 @@ const myDebounce=(func,delay)=>{
 
   return function(...args){
 clearTimeout(timer)
-let timer=setTimeout(()=>{
+timer=setTimeout(()=>{
   func(...args)
 },delay)
   }
